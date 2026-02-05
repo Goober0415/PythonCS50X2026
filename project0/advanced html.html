@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+//advanced html
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            border-bottom: 1px solid #ebebeb;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: normal;
+        }
+
+        .logo .g { color: #4285f4; }
+        .logo .o1 { color: #ea4335; }
+        .logo .o2 { color: #fbbc05; }
+        .logo .g2 { color: #4285f4; }
+        .logo .l { color: #34a853; }
+        .logo .e { color: #ea4335; }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 13px;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 1140px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: #d93025;
+            font-size: 20px;
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        /* Form */
+        .form-section {
+            margin-bottom: 40px;
+        }
+
+        .form-section h2 {
+            font-size: 16px;
+            font-weight: normal;
+            color: #222;
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-row label {
+            width: 200px;
+            font-size: 13px;
+            color: #222;
+        }
+
+        .form-row input[type="text"] {
+            flex: 1;
+            max-width: 600px;
+            padding: 8px 10px;
+            border: 1px solid #d9d9d9;
+            border-radius: 1px;
+            font-size: 13px;
+        }
+
+        .form-row input[type="text"]:focus {
+            outline: none;
+            border-color: #4285f4;
+            box-shadow: 0 0 0 1px #4285f4;
+        }
+
+        /* Submit button */
+        .submit-section {
+            text-align: right;
+            max-width: 800px;
+        }
+
+        .btn-submit {
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            border-radius: 2px;
+            padding: 10px 20px;
+            font-size: 13px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-submit:hover {
+            background-color: #3367d6;
+            box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">
+            <span class="g">G</span><span class="o1">o</span><span class="o2">o</span><span class="g2">g</span><span class="l">l</span><span class="e">e</span>
+        </div>
+        <div class="nav">
+            <a href="index.html">Google Search</a>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="container">
+        <h1>Advanced Search</h1>
+
+        <form action="https://www.google.com/search" method="GET">
+            <div class="form-section">
+                <h2>Find pages with...</h2>
+                
+                <div class="form-row">
+                    <label>all these words:</label>
+                    <input type="text" name="as_q">
+                </div>
+
+                <div class="form-row">
+                    <label>this exact word or phrase:</label>
+                    <input type="text" name="as_epq">
+                </div>
+
+                <div class="form-row">
+                    <label>any of these words:</label>
+                    <input type="text" name="as_oq">
+                </div>
+
+                <div class="form-row">
+                    <label>none of these words:</label>
+                    <input type="text" name="as_eq">
+                </div>
+            </div>
+
+            <div class="submit-section">
+                <input type="submit" class="btn-submit" value="Advanced Search">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
